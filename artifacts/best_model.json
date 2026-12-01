@@ -1,0 +1,33 @@
+{
+  "model_name": "Stacking Ensemble",
+  "model_file": "stacking_ensemble.pkl",
+  "r2": 0.9910899074938356,
+  "accuracy_pct": 95.58,
+  "mae": 550596.1114749514,
+  "rmse": 1263239.7029578225,
+  "feature_names": [
+    "area_sqft",
+    "bedrooms",
+    "bathrooms",
+    "age_years",
+    "floor_number",
+    "total_floors",
+    "parking",
+    "amenities_score",
+    "log_area",
+    "bed_bath_ratio",
+    "area_per_bed",
+    "floor_ratio",
+    "age_bucket",
+    "is_new",
+    "locality_price_enc",
+    "city_price_enc",
+    "tier_area_interact",
+    "state",
+    "property_type",
+    "furnishing",
+    "facing"
+  ],
+  "log_transformed": true,
+  "trained_at": "2026-11-29 20:58"
+}

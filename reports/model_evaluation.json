@@ -1,0 +1,82 @@
+[
+  {
+    "model_name": "Linear Regression",
+    "metrics": {
+      "mae": 3911880.0924508204,
+      "mse": 52904821810966.555,
+      "rmse": 7273570.08703199,
+      "r2": 0.707291365224018,
+      "mape": 41.92580266602341,
+      "accuracy_pct": 58.07
+    },
+    "plots": {
+      "actual_vs_predicted": "C:\\Users\\PRANAV KARTHIK V\\Downloads\\HousePrice AI\\reports\\figures\\linear_regression_actual_vs_predicted.png",
+      "residuals": "C:\\Users\\PRANAV KARTHIK V\\Downloads\\HousePrice AI\\reports\\figures\\linear_regression_residuals.png",
+      "learning_curve": "C:\\Users\\PRANAV KARTHIK V\\Downloads\\HousePrice AI\\reports\\figures\\linear_regression_learning_curve.png"
+    }
+  },
+  {
+    "model_name": "Decision Tree",
+    "metrics": {
+      "mae": 3785488.3630591757,
+      "mse": 50877565684398.766,
+      "rmse": 7132851.160959323,
+      "r2": 0.7185076467053008,
+      "mape": 32.924285146151874,
+      "accuracy_pct": 67.08
+    },
+    "plots": {
+      "actual_vs_predicted": "C:\\Users\\PRANAV KARTHIK V\\Downloads\\HousePrice AI\\reports\\figures\\decision_tree_actual_vs_predicted.png",
+      "residuals": "C:\\Users\\PRANAV KARTHIK V\\Downloads\\HousePrice AI\\reports\\figures\\decision_tree_residuals.png",
+      "learning_curve": "C:\\Users\\PRANAV KARTHIK V\\Downloads\\HousePrice AI\\reports\\figures\\decision_tree_learning_curve.png"
+    }
+  },
+  {
+    "model_name": "Random Forest",
+    "metrics": {
+      "mae": 2851452.2986666667,
+      "mse": 29163713523845.44,
+      "rmse": 5400343.8338540485,
+      "r2": 0.8386447496021406,
+      "mape": 23.303939611569444,
+      "accuracy_pct": 76.7
+    },
+    "plots": {
+      "actual_vs_predicted": "C:\\Users\\PRANAV KARTHIK V\\Downloads\\HousePrice AI\\reports\\figures\\random_forest_actual_vs_predicted.png",
+      "residuals": "C:\\Users\\PRANAV KARTHIK V\\Downloads\\HousePrice AI\\reports\\figures\\random_forest_residuals.png",
+      "learning_curve": "C:\\Users\\PRANAV KARTHIK V\\Downloads\\HousePrice AI\\reports\\figures\\random_forest_learning_curve.png"
+    }
+  },
+  {
+    "model_name": "Gradient Boosting",
+    "metrics": {
+      "mae": 3194714.7266476755,
+      "mse": 32308076661242.836,
+      "rmse": 5684019.410702503,
+      "r2": 0.8212478052465558,
+      "mape": 29.28814873313484,
+      "accuracy_pct": 70.71
+    },
+    "plots": {
+      "actual_vs_predicted": "C:\\Users\\PRANAV KARTHIK V\\Downloads\\HousePrice AI\\reports\\figures\\gradient_boosting_actual_vs_predicted.png",
+      "residuals": "C:\\Users\\PRANAV KARTHIK V\\Downloads\\HousePrice AI\\reports\\figures\\gradient_boosting_residuals.png",
+      "learning_curve": "C:\\Users\\PRANAV KARTHIK V\\Downloads\\HousePrice AI\\reports\\figures\\gradient_boosting_learning_curve.png"
+    }
+  },
+  {
+    "model_name": "Hist Gradient Boosting",
+    "metrics": {
+      "mae": 2820248.194328423,
+      "mse": 28385723132123.434,
+      "rmse": 5327825.366143623,
+      "r2": 0.8429491683230553,
+      "mape": 23.179068345137406,
+      "accuracy_pct": 76.82
+    },
+    "plots": {
+      "actual_vs_predicted": "C:\\Users\\PRANAV KARTHIK V\\Downloads\\HousePrice AI\\reports\\figures\\hist_gradient_boosting_actual_vs_predicted.png",
+      "residuals": "C:\\Users\\PRANAV KARTHIK V\\Downloads\\HousePrice AI\\reports\\figures\\hist_gradient_boosting_residuals.png",
+      "learning_curve": "C:\\Users\\PRANAV KARTHIK V\\Downloads\\HousePrice AI\\reports\\figures\\hist_gradient_boosting_learning_curve.png"
+    }
+  }
+]

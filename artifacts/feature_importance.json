@@ -1,0 +1,1332 @@
+[
+  {
+    "feature": "area_sqft",
+    "importance": 0.36776406572629206,
+    "direction": "negative"
+  },
+  {
+    "feature": "state_Delhi",
+    "importance": 0.17430972775006276,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Mumbai",
+    "importance": 0.07242828587171884,
+    "direction": "negative"
+  },
+  {
+    "feature": "city_New Delhi",
+    "importance": 0.02821208764285948,
+    "direction": "negative"
+  },
+  {
+    "feature": "city_Bangalore",
+    "importance": 0.02807334190317922,
+    "direction": "negative"
+  },
+  {
+    "feature": "city_South Delhi",
+    "importance": 0.02558410537406647,
+    "direction": "negative"
+  },
+  {
+    "feature": "city_Gurgaon",
+    "importance": 0.023205500818502964,
+    "direction": "positive"
+  },
+  {
+    "feature": "amenities_score",
+    "importance": 0.02051617512804464,
+    "direction": "negative"
+  },
+  {
+    "feature": "city_Chennai",
+    "importance": 0.016459730835786845,
+    "direction": "negative"
+  },
+  {
+    "feature": "city_Pune",
+    "importance": 0.01576637777158319,
+    "direction": "positive"
+  },
+  {
+    "feature": "state_Maharashtra",
+    "importance": 0.015221185150538604,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Hyderabad",
+    "importance": 0.014733464749050374,
+    "direction": "positive"
+  },
+  {
+    "feature": "state_Goa",
+    "importance": 0.012759637306260327,
+    "direction": "negative"
+  },
+  {
+    "feature": "city_Navi Mumbai",
+    "importance": 0.012102684294453749,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Thane",
+    "importance": 0.010534410921673667,
+    "direction": "negative"
+  },
+  {
+    "feature": "state_Chandigarh",
+    "importance": 0.009296983611448865,
+    "direction": "negative"
+  },
+  {
+    "feature": "city_Kolkata",
+    "importance": 0.009194340935305296,
+    "direction": "negative"
+  },
+  {
+    "feature": "city_Delhi",
+    "importance": 0.008679253471164551,
+    "direction": "negative"
+  },
+  {
+    "feature": "city_Panaji",
+    "importance": 0.006510805372779417,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Noida",
+    "importance": 0.005494316351964297,
+    "direction": "negative"
+  },
+  {
+    "feature": "city_Ahmedabad",
+    "importance": 0.005302693314088921,
+    "direction": "negative"
+  },
+  {
+    "feature": "state_Andaman and Nicobar Islands",
+    "importance": 0.004911129252760044,
+    "direction": "negative"
+  },
+  {
+    "feature": "age_years",
+    "importance": 0.004532423524931257,
+    "direction": "negative"
+  },
+  {
+    "feature": "city_Rohini",
+    "importance": 0.0038327629121605138,
+    "direction": "positive"
+  },
+  {
+    "feature": "bathrooms",
+    "importance": 0.00375197072876434,
+    "direction": "negative"
+  },
+  {
+    "feature": "city_Kochi",
+    "importance": 0.0037345517104324963,
+    "direction": "negative"
+  },
+  {
+    "feature": "total_floors",
+    "importance": 0.003692937337011712,
+    "direction": "negative"
+  },
+  {
+    "feature": "floor_number",
+    "importance": 0.0032526951600278012,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Mohali",
+    "importance": 0.0031055522030277276,
+    "direction": "positive"
+  },
+  {
+    "feature": "state_Himachal Pradesh",
+    "importance": 0.002874818515817982,
+    "direction": "negative"
+  },
+  {
+    "feature": "state_Bihar",
+    "importance": 0.0028718972532975813,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Panchkula",
+    "importance": 0.0028109942148927865,
+    "direction": "negative"
+  },
+  {
+    "feature": "parking",
+    "importance": 0.0028028112815101356,
+    "direction": "negative"
+  },
+  {
+    "feature": "state_Kerala",
+    "importance": 0.002467208990614874,
+    "direction": "negative"
+  },
+  {
+    "feature": "city_Kalyan",
+    "importance": 0.0024135260829977636,
+    "direction": "negative"
+  },
+  {
+    "feature": "city_Leh",
+    "importance": 0.00207543857324627,
+    "direction": "positive"
+  },
+  {
+    "feature": "state_Tripura",
+    "importance": 0.001970107131978212,
+    "direction": "negative"
+  },
+  {
+    "feature": "state_Jharkhand",
+    "importance": 0.0018158650314283402,
+    "direction": "negative"
+  },
+  {
+    "feature": "city_Faridabad",
+    "importance": 0.0017988033606934986,
+    "direction": "negative"
+  },
+  {
+    "feature": "city_Dehradun",
+    "importance": 0.00170317437940943,
+    "direction": "positive"
+  },
+  {
+    "feature": "state_Chhattisgarh",
+    "importance": 0.0016188897028320062,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Ghaziabad",
+    "importance": 0.0015705678897061479,
+    "direction": "negative"
+  },
+  {
+    "feature": "state_Haryana",
+    "importance": 0.001544821991053679,
+    "direction": "negative"
+  },
+  {
+    "feature": "bedrooms",
+    "importance": 0.0015222659321824357,
+    "direction": "negative"
+  },
+  {
+    "feature": "city_Chandigarh",
+    "importance": 0.0014838908613106366,
+    "direction": "negative"
+  },
+  {
+    "feature": "city_Mysuru",
+    "importance": 0.0014584223708898438,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Jaipur",
+    "importance": 0.0014220267546991392,
+    "direction": "negative"
+  },
+  {
+    "feature": "facing_North",
+    "importance": 0.0014085012440446607,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Shimla",
+    "importance": 0.0013690356828440892,
+    "direction": "negative"
+  },
+  {
+    "feature": "property_type_Apartment",
+    "importance": 0.0013526638245061518,
+    "direction": "positive"
+  },
+  {
+    "feature": "state_Mizoram",
+    "importance": 0.0013066396032855435,
+    "direction": "negative"
+  },
+  {
+    "feature": "city_Lucknow",
+    "importance": 0.0012978298437435827,
+    "direction": "negative"
+  },
+  {
+    "feature": "state_Lakshadweep",
+    "importance": 0.0012812040230542987,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Puducherry",
+    "importance": 0.0012697608960210588,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Srinagar",
+    "importance": 0.0012044513970113566,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Dwarka",
+    "importance": 0.0011735887416399215,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Shillong",
+    "importance": 0.0011611538944020661,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Thiruvananthapuram",
+    "importance": 0.0011414960651938647,
+    "direction": "negative"
+  },
+  {
+    "feature": "city_Coimbatore",
+    "importance": 0.001128254247601065,
+    "direction": "negative"
+  },
+  {
+    "feature": "state_Assam",
+    "importance": 0.0011061262281791768,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_North Delhi",
+    "importance": 0.0010860220587819787,
+    "direction": "positive"
+  },
+  {
+    "feature": "state_Manipur",
+    "importance": 0.0010855753666714387,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Surat",
+    "importance": 0.0010833966476071603,
+    "direction": "negative"
+  },
+  {
+    "feature": "city_Gandhinagar",
+    "importance": 0.001064301155536245,
+    "direction": "positive"
+  },
+  {
+    "feature": "state_Uttarakhand",
+    "importance": 0.001040832295860334,
+    "direction": "negative"
+  },
+  {
+    "feature": "state_Meghalaya",
+    "importance": 0.000985645331748963,
+    "direction": "negative"
+  },
+  {
+    "feature": "property_type_Villa",
+    "importance": 0.0009794329982504603,
+    "direction": "positive"
+  },
+  {
+    "feature": "property_type_Penthouse",
+    "importance": 0.0009497031300897741,
+    "direction": "positive"
+  },
+  {
+    "feature": "furnishing_Semi-Furnished",
+    "importance": 0.0009357049435894138,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Nainital",
+    "importance": 0.0008936695126105848,
+    "direction": "negative"
+  },
+  {
+    "feature": "furnishing_Furnished",
+    "importance": 0.0008933538610978058,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Visakhapatnam",
+    "importance": 0.0008634818264604615,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Vijayawada",
+    "importance": 0.0008414828174229032,
+    "direction": "positive"
+  },
+  {
+    "feature": "state_Odisha",
+    "importance": 0.0008144883169486073,
+    "direction": "negative"
+  },
+  {
+    "feature": "furnishing_Unfurnished",
+    "importance": 0.0007720273912835557,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Solapur",
+    "importance": 0.000718994749266545,
+    "direction": "positive"
+  },
+  {
+    "feature": "property_type_Builder Floor",
+    "importance": 0.0006975020737954956,
+    "direction": "positive"
+  },
+  {
+    "feature": "state_Karnataka",
+    "importance": 0.0006304969762527314,
+    "direction": "negative"
+  },
+  {
+    "feature": "city_Rishikesh",
+    "importance": 0.0006076376680844354,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Howrah",
+    "importance": 0.0005877627553990479,
+    "direction": "negative"
+  },
+  {
+    "feature": "facing_East",
+    "importance": 0.0005787290441662229,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Indore",
+    "importance": 0.0005671335542312242,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Kozhikode",
+    "importance": 0.000558079330850387,
+    "direction": "negative"
+  },
+  {
+    "feature": "city_Amravati",
+    "importance": 0.0005579096746681114,
+    "direction": "negative"
+  },
+  {
+    "feature": "city_Bhubaneswar",
+    "importance": 0.0005395062770735456,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Mangaluru",
+    "importance": 0.0005361000651269887,
+    "direction": "negative"
+  },
+  {
+    "feature": "state_Telangana",
+    "importance": 0.0005327336003100214,
+    "direction": "negative"
+  },
+  {
+    "feature": "city_Hazaribagh",
+    "importance": 0.000493769067035522,
+    "direction": "negative"
+  },
+  {
+    "feature": "city_Rewa",
+    "importance": 0.0004827518096931713,
+    "direction": "negative"
+  },
+  {
+    "feature": "city_Korba",
+    "importance": 0.00048067329461283216,
+    "direction": "negative"
+  },
+  {
+    "feature": "city_Kadapa",
+    "importance": 0.0004728991072237893,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Kailashahar",
+    "importance": 0.0004626877271906629,
+    "direction": "negative"
+  },
+  {
+    "feature": "state_Rajasthan",
+    "importance": 0.00044734685108496926,
+    "direction": "negative"
+  },
+  {
+    "feature": "city_Mokokchung",
+    "importance": 0.0004374204867795754,
+    "direction": "negative"
+  },
+  {
+    "feature": "city_Davanagere",
+    "importance": 0.00041915481972629756,
+    "direction": "negative"
+  },
+  {
+    "feature": "city_Aligarh",
+    "importance": 0.00038959374738204783,
+    "direction": "negative"
+  },
+  {
+    "feature": "city_Udaipur",
+    "importance": 0.0003792172378917127,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Nizamabad",
+    "importance": 0.00036901746001775335,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Dharamshala",
+    "importance": 0.00036804118191836914,
+    "direction": "negative"
+  },
+  {
+    "feature": "city_Nanded",
+    "importance": 0.00035757349238436925,
+    "direction": "positive"
+  },
+  {
+    "feature": "facing_South",
+    "importance": 0.00035345909321646935,
+    "direction": "positive"
+  },
+  {
+    "feature": "facing_West",
+    "importance": 0.0003471508002807183,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Palakkad",
+    "importance": 0.00032617715422857726,
+    "direction": "negative"
+  },
+  {
+    "feature": "city_Pasighat",
+    "importance": 0.0003186325366708945,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Guwahati",
+    "importance": 0.00030302327662092644,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Mapusa",
+    "importance": 0.00030262741418895085,
+    "direction": "negative"
+  },
+  {
+    "feature": "city_Moradabad",
+    "importance": 0.000300836216586649,
+    "direction": "negative"
+  },
+  {
+    "feature": "city_Gangtok",
+    "importance": 0.00027199157765460874,
+    "direction": "negative"
+  },
+  {
+    "feature": "state_Uttar Pradesh",
+    "importance": 0.00026977337025265504,
+    "direction": "negative"
+  },
+  {
+    "feature": "city_Margao",
+    "importance": 0.0002484265974883982,
+    "direction": "negative"
+  },
+  {
+    "feature": "city_Thoubal",
+    "importance": 0.0002408225200623191,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Jammu",
+    "importance": 0.00022307906514571155,
+    "direction": "positive"
+  },
+  {
+    "feature": "state_West Bengal",
+    "importance": 0.00021941195726212463,
+    "direction": "negative"
+  },
+  {
+    "feature": "city_Balasore",
+    "importance": 0.00021565362784403577,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Havelock Island",
+    "importance": 0.00021292215901335258,
+    "direction": "negative"
+  },
+  {
+    "feature": "state_Tamil Nadu",
+    "importance": 0.00021170010479612856,
+    "direction": "negative"
+  },
+  {
+    "feature": "city_Baddi",
+    "importance": 0.0002104317851510014,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Junagadh",
+    "importance": 0.0002092694035137804,
+    "direction": "negative"
+  },
+  {
+    "feature": "city_Rajnandgaon",
+    "importance": 0.00019785902529228939,
+    "direction": "negative"
+  },
+  {
+    "feature": "property_type_Independent House",
+    "importance": 0.0001775073547698031,
+    "direction": "negative"
+  },
+  {
+    "feature": "city_Aurangabad",
+    "importance": 0.00017413247502482264,
+    "direction": "negative"
+  },
+  {
+    "feature": "city_Ayodhya",
+    "importance": 0.00016716393908833461,
+    "direction": "negative"
+  },
+  {
+    "feature": "city_Lunglei",
+    "importance": 0.00016232714892079085,
+    "direction": "negative"
+  },
+  {
+    "feature": "city_Nagaon",
+    "importance": 0.00016121316386583125,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Khammam",
+    "importance": 0.00014475986456716577,
+    "direction": "negative"
+  },
+  {
+    "feature": "city_Purnia",
+    "importance": 0.00013953946480489745,
+    "direction": "negative"
+  },
+  {
+    "feature": "city_Thoothukudi",
+    "importance": 0.0001327146492038187,
+    "direction": "negative"
+  },
+  {
+    "feature": "city_Jowai",
+    "importance": 0.00013196277348811398,
+    "direction": "negative"
+  },
+  {
+    "feature": "city_Jhansi",
+    "importance": 0.00012755524792299128,
+    "direction": "negative"
+  },
+  {
+    "feature": "city_Bhilwara",
+    "importance": 0.00012271757854933604,
+    "direction": "positive"
+  },
+  {
+    "feature": "state_Puducherry",
+    "importance": 0.00011982479347404067,
+    "direction": "negative"
+  },
+  {
+    "feature": "city_Sagar",
+    "importance": 0.00011858532773636637,
+    "direction": "negative"
+  },
+  {
+    "feature": "city_Kavaratti",
+    "importance": 0.00010412412383885876,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Jamnagar",
+    "importance": 0.00010178707607012509,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Tezpur",
+    "importance": 7.896063628471821e-05,
+    "direction": "negative"
+  },
+  {
+    "feature": "city_Ponda",
+    "importance": 7.887878561250733e-05,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Shimoga",
+    "importance": 6.359219350943171e-05,
+    "direction": "negative"
+  },
+  {
+    "feature": "city_Gulbarga",
+    "importance": 6.24515241053887e-05,
+    "direction": "negative"
+  },
+  {
+    "feature": "city_Yanam",
+    "importance": 5.455590435123365e-05,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Bihar Sharif",
+    "importance": 5.43501131814882e-05,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Ludhiana",
+    "importance": 5.105914526157635e-05,
+    "direction": "negative"
+  },
+  {
+    "feature": "city_Kolhapur",
+    "importance": 4.886348063585711e-05,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Kharagpur",
+    "importance": 4.3929310030891075e-05,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Hisar",
+    "importance": 4.291339427821639e-05,
+    "direction": "positive"
+  },
+  {
+    "feature": "state_Andhra Pradesh",
+    "importance": 0.0,
+    "direction": "positive"
+  },
+  {
+    "feature": "state_Arunachal Pradesh",
+    "importance": 0.0,
+    "direction": "positive"
+  },
+  {
+    "feature": "state_Dadra and Nagar Haveli and Daman and Diu",
+    "importance": 0.0,
+    "direction": "positive"
+  },
+  {
+    "feature": "state_Gujarat",
+    "importance": 0.0,
+    "direction": "positive"
+  },
+  {
+    "feature": "state_Jammu and Kashmir",
+    "importance": 0.0,
+    "direction": "positive"
+  },
+  {
+    "feature": "state_Ladakh",
+    "importance": 0.0,
+    "direction": "positive"
+  },
+  {
+    "feature": "state_Madhya Pradesh",
+    "importance": 0.0,
+    "direction": "positive"
+  },
+  {
+    "feature": "state_Nagaland",
+    "importance": 0.0,
+    "direction": "positive"
+  },
+  {
+    "feature": "state_Punjab",
+    "importance": 0.0,
+    "direction": "positive"
+  },
+  {
+    "feature": "state_Sikkim",
+    "importance": 0.0,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Agartala",
+    "importance": 0.0,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Agatti",
+    "importance": 0.0,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Agra",
+    "importance": 0.0,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Aizawl",
+    "importance": 0.0,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Ajmer",
+    "importance": 0.0,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Alappuzha",
+    "importance": 0.0,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Alwar",
+    "importance": 0.0,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Ambala",
+    "importance": 0.0,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Amritsar",
+    "importance": 0.0,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Anantnag",
+    "importance": 0.0,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Asansol",
+    "importance": 0.0,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Baramulla",
+    "importance": 0.0,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Bardhaman",
+    "importance": 0.0,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Bareilly",
+    "importance": 0.0,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Bathinda",
+    "importance": 0.0,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Belagavi",
+    "importance": 0.0,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Berhampur",
+    "importance": 0.0,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Bhagalpur",
+    "importance": 0.0,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Bhavnagar",
+    "importance": 0.0,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Bhilai",
+    "importance": 0.0,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Bhopal",
+    "importance": 0.0,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Bikaner",
+    "importance": 0.0,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Bilaspur",
+    "importance": 0.0,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Bokaro",
+    "importance": 0.0,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Champhai",
+    "importance": 0.0,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Chandigarh South",
+    "importance": 0.0,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Churachandpur",
+    "importance": 0.0,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Cuttack",
+    "importance": 0.0,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Daman",
+    "importance": 0.0,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Darbhanga",
+    "importance": 0.0,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Deoghar",
+    "importance": 0.0,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Dhanbad",
+    "importance": 0.0,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Dharmanagar",
+    "importance": 0.0,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Dibrugarh",
+    "importance": 0.0,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Dimapur",
+    "importance": 0.0,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Diu",
+    "importance": 0.0,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Durg",
+    "importance": 0.0,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Durgapur",
+    "importance": 0.0,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Erode",
+    "importance": 0.0,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Gaya",
+    "importance": 0.0,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Gorakhpur",
+    "importance": 0.0,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Guntur",
+    "importance": 0.0,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Gwalior",
+    "importance": 0.0,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Gyalshing",
+    "importance": 0.0,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Haldwani",
+    "importance": 0.0,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Haridwar",
+    "importance": 0.0,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Hoshiarpur",
+    "importance": 0.0,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Hubli",
+    "importance": 0.0,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Imphal",
+    "importance": 0.0,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Itanagar",
+    "importance": 0.0,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Jabalpur",
+    "importance": 0.0,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Jalandhar",
+    "importance": 0.0,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Jamshedpur",
+    "importance": 0.0,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Jodhpur",
+    "importance": 0.0,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Jorhat",
+    "importance": 0.0,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Kakinada",
+    "importance": 0.0,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Kannur",
+    "importance": 0.0,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Kanpur",
+    "importance": 0.0,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Karaikal",
+    "importance": 0.0,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Kargil",
+    "importance": 0.0,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Karimnagar",
+    "importance": 0.0,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Karnal",
+    "importance": 0.0,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Kohima",
+    "importance": 0.0,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Kollam",
+    "importance": 0.0,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Kota",
+    "importance": 0.0,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Kullu",
+    "importance": 0.0,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Kurnool",
+    "importance": 0.0,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Madurai",
+    "importance": 0.0,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Mahe",
+    "importance": 0.0,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Mandi",
+    "importance": 0.0,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Mathura",
+    "importance": 0.0,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Meerut",
+    "importance": 0.0,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Muzaffarpur",
+    "importance": 0.0,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Nagpur",
+    "importance": 0.0,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Naharlagun",
+    "importance": 0.0,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Namchi",
+    "importance": 0.0,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Nashik",
+    "importance": 0.0,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Nellore",
+    "importance": 0.0,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Panipat",
+    "importance": 0.0,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Patiala",
+    "importance": 0.0,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Patna",
+    "importance": 0.0,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Port Blair",
+    "importance": 0.0,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Prayagraj",
+    "importance": 0.0,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Puri",
+    "importance": 0.0,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Raipur",
+    "importance": 0.0,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Rajahmundry",
+    "importance": 0.0,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Rajkot",
+    "importance": 0.0,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Ranchi",
+    "importance": 0.0,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Rohtak",
+    "importance": 0.0,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Roorkee",
+    "importance": 0.0,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Rourkela",
+    "importance": 0.0,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Salem",
+    "importance": 0.0,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Sambalpur",
+    "importance": 0.0,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Silchar",
+    "importance": 0.0,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Siliguri",
+    "importance": 0.0,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Silvassa",
+    "importance": 0.0,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Solan",
+    "importance": 0.0,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Sonipat",
+    "importance": 0.0,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Tawang",
+    "importance": 0.0,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Thrissur",
+    "importance": 0.0,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Tiruchirappalli",
+    "importance": 0.0,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Tirunelveli",
+    "importance": 0.0,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Tirupati",
+    "importance": 0.0,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Tura",
+    "importance": 0.0,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Udaipur Tripura",
+    "importance": 0.0,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Udhampur",
+    "importance": 0.0,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Ujjain",
+    "importance": 0.0,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Vadodara",
+    "importance": 0.0,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Varanasi",
+    "importance": 0.0,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Vasco da Gama",
+    "importance": 0.0,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Vellore",
+    "importance": 0.0,
+    "direction": "positive"
+  },
+  {
+    "feature": "city_Warangal",
+    "importance": 0.0,
+    "direction": "positive"
+  }
+]

@@ -1,0 +1,137 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+parts/
+var/
+sdist/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+.installed.cfg
+lib/
+lib64/
+*.manifest
+*.spec
+MANIFEST
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+.env/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Distribution / packaging
+.Python
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+pytestdebug.log
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+*.ipynb
+
+# Data Science / ML
+*.pkl
+*.joblib
+*.h5
+*.hdf5
+*.npy
+*.npz
+*.parquet
+*.feather
+mlruns/
+.mlflow/
+wandb/
+lightning_logs/
+
+# Data files (large datasets)
+data/raw/
+data/processed/
+*.csv
+*.xlsx
+*.xls
+*.json.gz
+*.zip
+*.tar.gz
+
+# Artifacts
+artifacts/models/
+artifacts/*.pkl
+artifacts/*.joblib
+
+# Reports (generated)
+reports/figures/
+reports/*.html
+
+# IDE and editor files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Node.js / Frontend
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.pnpm-store/
+frontend/dist/
+frontend/build/
+frontend/.next/
+frontend/out/
+.next/
+out/
+
+# Package manager lock files (choose one)
+# package-lock.json
+# yarn.lock
+
+# Testing
+.jest-cache/
+coverage/
+test-results/
+
+# Logs
+logs/
+*.log
+*.log.*
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Docker
+.dockerignore
+docker-compose.override.yml
